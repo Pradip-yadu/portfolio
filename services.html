@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .services{
+    padding:100px 10%;
+    background:#0f172a;
+}
+
+.services-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    margin-top:50px;
+}
+
+.service-box{
+    background:#1e293b;
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+    border:1px solid #38bdf8;
+    transition:0.4s ease;
+}
+
+.service-box:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px #38bdf8;
+}
+
+.service-box img{
+    width:80px;
+    height:80px;
+    margin-bottom:20px;
+}
+
+.service-box h3{
+    color:white;
+    font-size:24px;
+    margin-bottom:15px;
+}
+
+.service-box p{
+    color:#cbd5e1;
+    line-height:1.7;
+}
+
+
+
+
+</style>
+<body>
+    <section id="services" class="services">
+    <h2 class="heading">My <span>Services</span></h2>
+
+    <div class="services-container">
+
+        <div class="service-box">
+            
+            <h3>Web Development</h3>
+            <p>I create responsive and modern websites using HTML, CSS and JavaScript.</p>
+        </div>
+
+        <div class="service-box">
+
+            <h3>Frontend Design</h3>
+            <p>Beautiful and user-friendly website interfaces with modern UI design.</p>
+        </div>
+
+        <div class="service-box">
+           
+            <h3>Responsive Design</h3>
+            <p>Websites that work perfectly on mobile, tablet and desktop devices.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
